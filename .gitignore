@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+# Arquivos gerados
+dev-dist/
+
+# Arquivos temporários de verificação
+verify-neon.mjs

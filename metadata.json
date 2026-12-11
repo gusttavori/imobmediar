@@ -1,0 +1,8 @@
+{
+  "name": "Mediar CRM",
+  "description": "CRM imobiliário multi-tenant para corretores e equipes: gestão de contatos, leads, imóveis, autorizações, funil Kanban, agenda e transações.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
